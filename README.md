@@ -20,6 +20,7 @@ Zero-dependency browser tools and open writing grounded in measured workflows an
 | **Sumi-Cosmos Pass Explorer** | Scrub 1:1 across 3D Blender relief passes, ink washes, sacred geometry, and 4K composition | [Open Explorer](https://lennertvhoy.github.io/sumi-cosmos/) |
 | ***The Last Light*** | Open 22-chapter book (~134k words + 7 appendices) on cognitive debt, verification, and conscious delegation | [Read the Book](https://lennertvhoy.github.io/Lenny_Guides/book/) |
 | **Field Notes** | Self-contained static HTML writeups on local AI, agents, and systems — starting with [An Autonomous, Tor-Routed AI Agent on a Consumer GPU](https://lennertvhoy.github.io/field-notes/tor-routed-agent/) | [Read Field Notes](https://lennertvhoy.github.io/field-notes/) |
+| **Field Prompting Techniques** | 12 mined agent-steering moves from 129 sessions (17-word median turn) — surgical 10–35 word steering with 5-min exercises | [Read Field Guide](https://lennertvhoy.github.io/Lenny_Guides/prompts/field-prompting-techniques/) |
 
 ---
 
