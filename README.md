@@ -1,30 +1,11 @@
 # Lennert Van Hoyweghen
 
-I build plain-file AI coding workflows, local Linux/Wayland/ROCm tools, and open engineering labs for developers who want verifiable systems they can inspect with `cat`, diff in `git`, and run on their own hardware.
+I teach IT and build plain-file tools for people who run coding agents on Linux.
 
-## Flagship Proof
+- **[Would Your Tests Catch This?](https://lennertvhoy.github.io/Lenny_Guides/interactive/mutation-testing-lab/)** starts with a passing test suite and injects real bugs so you can watch weak assertions stay green. It runs in your browser.
+- **[ProjectState_Template](https://github.com/lennertvhoy/ProjectState_Template)** keeps project goals, rules, and working state inside a repository so coding sessions can be read with `cat` and reviewed with `git diff`.
+- **[Tor-Routed Local Agent Field Notes](https://lennertvhoy.github.io/field-notes/tor-routed-agent/)** documents what happened when I ran a local coding agent at up to 183,000 tokens of context on a 16 GB graphics card, including where it failed.
+- **[Governing AI Agents](https://lennertvhoy.github.io/governing-ai-agents/)** covers plain-file memory across coding CLIs, independent verification, and keeping background automation from quietly stalling (includes PDF and audio).
+- **[rocm-gpu-tts](https://github.com/lennertvhoy/rocm-gpu-tts)** and **[wayland-raw-accel](https://github.com/lennertvhoy/wayland-raw-accel)** are standalone Linux tools for local AMD ROCm text-to-speech and Wayland mouse acceleration.
 
-- **Experiment — [Would Your Tests Catch This? (Mutation Testing Lab)](https://lennertvhoy.github.io/Lenny_Guides/interactive/mutation-testing-lab/)**
-  *Problem:* AI-authored tests stay green while real boundary bugs ship because author and verifier share the same blind spots.
-  *Outcome:* Zero-dependency browser lab injecting real mutants into green suites so you watch weak assertions pass, then compare independent verifiers live.
-
-- **Implementation — [ProjectState_Template](https://github.com/lennertvhoy/ProjectState_Template) & [rocm-gpu-tts](https://github.com/lennertvhoy/rocm-gpu-tts)**
-  *Problem:* Long agent sessions drift off-spec while local GPU daemons either lock VRAM or rely on cloud APIs.
-  *Outcome:* Four-file repo workflow (`PROJECT.md`, `STATE.yaml`, hooks, receipts) alongside a socket-activated AMD ROCm neural TTS daemon (`~20 ms` CLI dispatch) with VRAM admission guards.
-
-- **Teaching & Almanac — [Lenny Guides](https://lennertvhoy.github.io/Lenny_Guides/) & [*The Last Light*](https://lennertvhoy.github.io/Lenny_Guides/book/)**
-  *Problem:* Hard-won lessons on agent reliability, spaced repetition, and local systems disappear into chat logs.
-  *Outcome:* 55+ English guides, 14 Dutch flagship pages, a Symptom-First Diagnostic Index, five browser labs, and a free 22-chapter open book (~134k words, CC BY-SA 4.0).
-
-## Measured Field Evidence
-
-- **`408:1` context-resending tax & `0/3 → 3/3` hook retention** — Replayed a 623-turn, 153M-token session meltdown and moved rules from prompt prose into host hooks so constraints survive compaction ([Postmortem Museum](https://lennertvhoy.github.io/Lenny_Guides/prompts/agent-failure-modes/) · [ProjectState Guide](https://lennertvhoy.github.io/Lenny_Guides/workflows/projectstate/)).
-- **`17-word` median steering turn across `129` sessions** — Mined `566` real human turns across three coding CLIs into 13 surgical steering moves with 5-minute exercises ([Field Prompting Techniques](https://lennertvhoy.github.io/Lenny_Guides/prompts/field-prompting-techniques/)).
-
-## Current Investigation
-
-**Dec 2026 — Verification Engineering & Tor-Routed Consumer-GPU Agents:** Breaking author/verifier blind-spot correlation ([The Correlated Verifier Problem](https://lennertvhoy.github.io/Lenny_Guides/prompts/correlated-verifier-problem/)) while running isolated, Tor-only local model agents on consumer GPUs ([Field Notes](https://lennertvhoy.github.io/field-notes/tor-routed-agent/)).
-
----
-
-[Hub](https://lennertvhoy.github.io/) · [Builder's Almanac](https://lennertvhoy.github.io/Lenny_Guides/) · [Diagnostic Index](https://lennertvhoy.github.io/Lenny_Guides/diagnostics/) · [Field Notes](https://lennertvhoy.github.io/field-notes/) · [Atom Feed](https://lennertvhoy.github.io/feed.xml)
+My teaching guides, diagnostic index, and browser experiments live in **[Lenny Guides](https://lennertvhoy.github.io/Lenny_Guides/)**. All public repositories are indexed at **[lennertvhoy.github.io](https://lennertvhoy.github.io/)**. I also keep an open book draft, [*The Last Light*](https://lennertvhoy.github.io/Lenny_Guides/book/), about deciding what to delegate to machines.
