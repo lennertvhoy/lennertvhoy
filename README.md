@@ -1,11 +1,24 @@
 # Lennert Van Hoyweghen
 
-I teach IT and build plain-file tools for people who run coding agents on Linux.
+I am an IT trainer in Belgium. I build plain-file tools, browser labs, and Linux and networking guides so students and developers can see how systems and coding agents actually work.
 
-- **[Would Your Tests Catch This?](https://lennertvhoy.github.io/Lenny_Guides/interactive/mutation-testing-lab/)** starts with a passing test suite and injects real bugs so you can watch weak assertions stay green. It runs in your browser.
-- **[ProjectState_Template](https://github.com/lennertvhoy/ProjectState_Template)** keeps project goals, rules, and working state inside a repository so coding sessions can be read with `cat` and reviewed with `git diff`.
-- **[Tor-Routed Local Agent Field Notes](https://lennertvhoy.github.io/field-notes/tor-routed-agent/)** documents what happened when I ran a local coding agent at up to 183,000 tokens of context on a 16 GB graphics card, including where it failed.
-- **[Governing AI Agents](https://lennertvhoy.github.io/governing-ai-agents/)** covers plain-file memory across coding CLIs, independent verification, and keeping background automation from quietly stalling (includes PDF and audio).
-- **[rocm-gpu-tts](https://github.com/lennertvhoy/rocm-gpu-tts)** and **[wayland-raw-accel](https://github.com/lennertvhoy/wayland-raw-accel)** are standalone Linux tools for local AMD ROCm text-to-speech and Wayland mouse acceleration.
+## Guides and Field Notes
 
-My teaching guides, diagnostic index, and browser experiments live in **[Lenny Guides](https://lennertvhoy.github.io/Lenny_Guides/)**. All public repositories are indexed at **[lennertvhoy.github.io](https://lennertvhoy.github.io/)**. I also keep an open book draft, [*The Last Light*](https://lennertvhoy.github.io/Lenny_Guides/book/), about deciding what to delegate to machines.
+- **[Lenny Guides](https://lennertvhoy.github.io/Lenny_Guides/)**: practical guides on networking, Linux, and agent workflows, paired with interactive browser labs and English spoken audio companions.
+- **[Governing AI Agents](https://lennertvhoy.github.io/governing-ai-agents/)**: a nine-chapter field manual on plain-file state across coding CLIs, independent verification, and reliable automation, available online, as a printable A4 PDF, and as a spoken audio guide.
+- **[Tor-Routed Local Agent](https://lennertvhoy.github.io/field-notes/tor-routed-agent/)**: field notes (with a spoken audio companion) from running a local coding agent over Tor at up to 183,000 tokens of context on a 16 GB GPU, including what broke and why.
+
+## Plain-File Workflows and Networking Labs
+
+- **[ProjectState_Template](https://github.com/lennertvhoy/ProjectState_Template)**: keeps project goals, constraints, current slice, and verified run evidence in four plain files so coding agents do not lose rules or report done without running checks.
+- **[StudyState_Template](https://github.com/lennertvhoy/StudyState_Template)**: turns a Git repository into a spaced-repetition study system operated by a coding agent, with FSRS-5 scheduling and evidence-backed readiness in Markdown and YAML.
+- **[LenniesAmazingCIDRConverter](https://github.com/lennertvhoy/LenniesAmazingCIDRConverter)**: a PowerShell IPv4 subnetting trainer that calculates equal-split, host-based, and VLSM problems step by step so students can verify their own paper calculations.
+- **[Game_Center](https://github.com/lennertvhoy/Game_Center)**: a Cisco Packet Tracer classroom lab covering a two-segment `/24` LAN with one router, six switches, management IPs, and basic switch port hardening.
+
+## Standalone Linux Tools
+
+- **[krita-mcp](https://github.com/lennertvhoy/krita-mcp)**: an MCP server that gives coding agents direct control over Krita documents, layers, drawing tools, and filters.
+- **[rocm-gpu-tts](https://github.com/lennertvhoy/rocm-gpu-tts)**: local text-to-speech on AMD ROCm GPUs for offline audio generation.
+- **[wayland-raw-accel](https://github.com/lennertvhoy/wayland-raw-accel)**: raw mouse acceleration curves for Wayland compositors on Linux.
+
+All public repositories and guides are indexed at **[lennertvhoy.github.io](https://lennertvhoy.github.io/)**.
